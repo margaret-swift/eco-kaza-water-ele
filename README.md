@@ -59,6 +59,8 @@ For brevity, file names in **/01_data** are assumed to be in the **/raw** folder
 
 ## /02_scripts
 
+- _utilities.R_ holds utility functions that are used across analyses.
+
 ### /00_google_earth_engine
 Scripts for Google Earth Engine code to create Ephemeral Surface Water (ESW) and Maximum Water Fill (MWF) datasets, as well as validation. Functions used across code snippets are found in 00_Functions.js. Validation code is found in 30_Validate_Accuracy.js (permalink: https://code.earthengine.google.com/7c1aed33d09b5c382d6db73357e0b3f4)
 
